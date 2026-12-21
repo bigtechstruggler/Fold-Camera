@@ -6,7 +6,7 @@ appcompat = "1.8.0"
 # CameraX prerelease required for dynamic concurrent-camera composition.
 camerax = "1.7.0-alpha03"
 constraintlayout = "2.2.2"
-coreKtx = "1.19.1"
+coreKtx = "1.20.0"
 material = "1.14.0"
 zxing = "3.5.4"
 
